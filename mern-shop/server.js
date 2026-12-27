@@ -4,7 +4,7 @@ const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const path = require('path');
 const { User, Product, Order } = require('./models');
-require('dns').setServers(['8.8.8.8', '1.1.1.1']);
+
 const { MONGODB_URI, JWT_SECRET, PORT = 5000 } = process.env;
 if (!MONGODB_URI || !JWT_SECRET) throw new Error('Set MONGODB_URI and JWT_SECRET');
 
